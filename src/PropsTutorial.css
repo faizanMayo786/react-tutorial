@@ -1,0 +1,180 @@
+.props-tutorial {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.tutorial-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.tutorial-header h1 {
+  font-size: 2rem;
+  color: #646cff;
+  margin-bottom: 0.5rem;
+}
+
+.tutorial-intro {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.tutorial-intro strong {
+  color: #333;
+}
+
+.tutorial-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #646cff;
+}
+
+.tutorial-section h2 {
+  font-size: 1.25rem;
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.tutorial-section p {
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.tutorial-section code {
+  background: #f0f4ff;
+  color: #646cff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.live-demo {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.live-demo .result-label {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+
+.tutorial-input {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  margin-right: 0.5rem;
+  margin-bottom: 1rem;
+  width: 200px;
+}
+
+.tutorial-input:focus {
+  outline: none;
+  border-color: #646cff;
+}
+
+.example-box {
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  margin-top: 0.5rem;
+}
+
+.example-box p {
+  margin: 0.5rem 0;
+}
+
+.user-card-example p {
+  margin: 0.4rem 0;
+}
+
+.card-example h4 {
+  margin: 0 0 0.75rem 0;
+  color: #646cff;
+}
+
+.demo-button {
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.demo-blue {
+  background: #646cff;
+  color: white;
+}
+
+.demo-green {
+  background: #28a745;
+  color: white;
+}
+
+.demo-red {
+  background: #dc3545;
+  color: white;
+}
+
+.code-toggle {
+  background: #f0f4ff;
+  color: #646cff;
+  border: 1px solid #646cff;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.code-toggle:hover {
+  background: #e3f2fd;
+}
+
+.tutorial-code {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+  font-family: "Courier New", monospace;
+}
+
+.summary ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+.summary li {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .props-tutorial {
+    padding: 1rem;
+  }
+
+  .tutorial-header h1 {
+    font-size: 1.5rem;
+  }
+}
